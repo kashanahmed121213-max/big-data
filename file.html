@@ -1,0 +1,2043 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Android Anime Theme</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+height:100vh;
+overflow:hidden;
+background:linear-gradient(
+135deg,
+#000428,
+#004e92,
+#000000);
+
+animation:bg 8s infinite alternate;
+
+}
+
+
+@keyframes bg{
+
+50%{
+
+filter:hue-rotate(90deg);
+
+}
+
+100%{
+
+filter:hue-rotate(180deg);
+
+}
+
+}
+
+
+.phone{
+
+width:100%;
+height:100vh;
+position:relative;
+
+}
+
+
+/* animated stars */
+
+.star{
+
+position:absolute;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+animation:move 8s infinite linear;
+
+}
+
+@keyframes move{
+
+0%{
+
+transform:translateY(-100px);
+
+}
+
+100%{
+
+transform:translateY(120vh);
+
+}
+
+}
+
+
+/* status bar */
+
+.status{
+
+height:50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+color:white;
+font-size:20px;
+backdrop-filter:blur(15px);
+
+}
+
+
+.clock{
+
+font-size:50px;
+text-align:center;
+color:white;
+padding-top:50px;
+text-shadow:
+0 0 30px cyan;
+
+}
+
+
+.title{
+
+text-align:center;
+color:white;
+font-size:25px;
+padding-top:10px;
+
+}
+
+
+/* search */
+
+.search{
+
+text-align:center;
+padding-top:40px;
+
+}
+
+.search input{
+
+width:90%;
+padding:18px;
+border:none;
+border-radius:30px;
+font-size:20px;
+outline:none;
+backdrop-filter:blur(20px);
+
+
+}
+
+
+
+/* app drawer */
+
+.apps{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:20px;
+
+padding:40px;
+
+}
+
+
+
+.app{
+
+height:90px;
+width:90px;
+
+border-radius:30px;
+
+background:
+rgba(255,255,255,.1);
+
+backdrop-filter:
+blur(25px);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:15px;
+
+cursor:pointer;
+
+transition:1s;
+
+box-shadow:
+
+0 0 20px cyan;
+
+}
+
+
+.app:hover{
+
+transform:scale(1.1);
+
+box-shadow:
+
+0 0 40px cyan;
+
+}
+
+
+
+/* notification */
+
+.notification{
+
+width:90%;
+height:120px;
+
+margin:auto;
+
+background:
+rgba(255,255,255,.1);
+
+backdrop-filter:
+blur(25px);
+
+border-radius:30px;
+
+color:white;
+
+padding:25px;
+
+box-shadow:
+0 0 30px cyan;
+
+}
+
+
+.bottom{
+
+position:absolute;
+
+bottom:20px;
+
+width:100%;
+
+display:flex;
+
+justify-content:
+space-around;
+
+color:white;
+
+font-size:35px;
+
+}
+
+
+.button{
+
+cursor:pointer;
+
+text-shadow:
+0 0 20px cyan;
+
+}
+
+
+.music{
+
+text-align:center;
+padding-top:20px;
+
+}
+
+
+.music button{
+
+padding:15px;
+
+width:200px;
+
+border:none;
+
+font-size:20px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+box-shadow:
+0 0 20px cyan;
+
+}
+
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="phone">
+
+
+
+<div class="status">
+
+<div>
+5G 📶
+</div>
+
+
+<div>
+100% 🔋
+</div>
+
+
+</div>
+
+
+
+
+<div class="clock"
+id="clock">
+
+00:00
+
+</div>
+
+
+<div class="title">
+
+ANDROID 16 AI THEME
+
+</div>
+
+
+
+
+<div class="search">
+
+<input
+placeholder=
+"Search Anything....">
+
+</div>
+
+
+
+<br>
+
+
+
+<div class="notification">
+
+<h2>
+
+Welcome Kashan Boss
+
+</h2>
+
+<br>
+
+AI Assistant Ready.
+
+</div>
+
+
+
+
+
+<div class="apps">
+
+
+<div class="app">
+
+AI
+
+</div>
+
+
+
+<div class="app">
+
+Music
+
+</div>
+
+
+
+<div class="app">
+
+Files
+
+</div>
+
+
+<div class="app">
+
+Notes
+
+</div>
+
+
+
+<div class="app">
+
+Gallery
+
+</div>
+
+
+
+<div class="app">
+
+Camera
+
+</div>
+
+
+
+<div class="app">
+
+Phone
+
+</div>
+
+
+
+<div class="app">
+
+SMS
+
+</div>
+
+
+
+<div class="app">
+
+Browser
+
+</div>
+
+
+
+<div class="app">
+
+Alarm
+
+</div>
+
+
+
+<div class="app">
+
+Clock
+
+</div>
+
+
+
+<div class="app">
+
+Game
+
+</div>
+
+
+
+<div class="app">
+
+Store
+
+</div>
+
+
+
+<div class="app">
+
+Theme
+
+</div>
+
+
+
+<div class="app">
+
+WiFi
+
+</div>
+
+
+
+<div class="app">
+
+Setting
+
+</div>
+
+
+
+</div>
+
+
+
+
+<div class="music">
+
+<button onclick="hello()">
+
+OPEN AI SYSTEM
+
+</button>
+
+</div>
+
+
+
+
+<div class="bottom">
+
+
+<div class="button">
+
+◀
+
+</div>
+
+
+
+<div class="button">
+
+●
+
+</div>
+
+
+
+<div class="button">
+
+🏠
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script>
+
+
+function hello(){
+
+alert(
+
+"ANDROID AI SYSTEM READY"
+
+);
+
+}
+
+
+
+function time(){
+
+
+let t=new Date();
+
+
+let h=t.getHours();
+
+let m=t.getMinutes();
+
+
+if(m<10){
+
+m="0"+m;
+
+}
+
+
+document.getElementById(
+"clock")
+
+.innerHTML=
+
+h+":"+m;
+
+
+}
+
+
+setInterval(time,1000);
+
+
+
+/* stars */
+
+for(let i=0;i<120;i++){
+
+let s=document.createElement("div");
+
+s.className="star";
+
+s.style.left=
+Math.random()*100+"%";
+
+s.style.animationDuration=
+(4+Math.random()*8)+"s";
+
+
+document.body.appendChild(s);
+
+}
+
+
+
+</script>
+
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Android 16 System</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+color:white;
+overflow:hidden;
+}
+
+#lockscreen{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(45deg,#000428,#004e92);
+
+}
+
+#time{
+
+font-size:70px;
+margin-bottom:20px;
+
+}
+
+input{
+
+padding:15px;
+width:300px;
+border:none;
+border-radius:30px;
+font-size:20px;
+
+}
+
+button{
+
+padding:15px;
+width:300px;
+margin-top:20px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:20px;
+
+}
+
+
+#home{
+
+display:none;
+height:100vh;
+overflow:auto;
+padding:20px;
+background:#111827;
+
+}
+
+
+.search{
+
+width:100%;
+padding:15px;
+border-radius:30px;
+
+}
+
+
+.apps{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:15px;
+
+margin-top:30px;
+
+}
+
+
+.app{
+
+height:80px;
+border-radius:25px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#222;
+
+cursor:pointer;
+
+}
+
+
+.page{
+
+display:none;
+margin-top:20px;
+padding:20px;
+background:#222;
+border-radius:25px;
+
+}
+
+
+.nav{
+
+position:fixed;
+
+bottom:10px;
+
+left:0;
+
+width:100%;
+
+display:flex;
+
+justify-content:space-around;
+
+font-size:35px;
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+
+<!--LOCK SCREEN-->
+
+
+<div id="lockscreen">
+
+<div id="time">
+00:00
+</div>
+
+
+<input type="password"
+
+placeholder="Password = 1212"
+
+id="pass">
+
+
+<button onclick="login()">
+
+UNLOCK
+
+</button>
+
+</div>
+
+
+
+<!--HOME SCREEN-->
+
+<div id="home">
+
+
+<h1>
+ANDROID 16
+</h1>
+
+
+<br>
+
+
+<input class="search"
+
+placeholder="Search Here">
+
+
+<div class="apps">
+
+
+<div class="app"
+onclick="openapp('calculator')">
+🧮
+</div>
+
+<div class="app"
+onclick="openapp('notes')">
+📝
+</div>
+
+<div class="app"
+onclick="openapp('ai')">
+🤖
+</div>
+
+<div class="app">
+📞
+</div>
+
+<div class="app">
+💬
+</div>
+
+<div class="app">
+🌐
+</div>
+
+<div class="app">
+📷
+</div>
+
+<div class="app">
+🖼
+</div>
+
+<div class="app">
+🎵
+</div>
+
+<div class="app">
+📁
+</div>
+
+<div class="app">
+📅
+</div>
+
+<div class="app">
+⏰
+</div>
+
+<div class="app">
+🎮
+</div>
+
+<div class="app">
+📶
+</div>
+
+<div class="app">
+🔵
+</div>
+
+<div class="app"
+onclick="openapp('setting')">
+⚙
+</div>
+
+
+</div>
+
+
+
+<!--Calculator-->
+
+<div class="page"
+
+id="calculator">
+
+<h2>
+Calculator
+</h2>
+
+<br>
+
+<input type="number"
+
+id="a"
+
+placeholder="Number">
+
+
+<br><br>
+
+
+<input type="number"
+
+id="b"
+
+placeholder="Number">
+
+
+<button onclick="sum()">
+
+ADD
+
+</button>
+
+
+<h2 id="result">
+
+0
+
+</h2>
+
+</div>
+
+
+
+<!--NOTES-->
+
+<div class="page"
+
+id="notes">
+
+
+<h2>
+Notes App
+</h2>
+
+<br>
+
+<textarea
+
+id="note"
+
+style="width:100%;
+height:150px">
+
+</textarea>
+
+
+<button onclick="save()">
+
+SAVE
+
+</button>
+
+</div>
+
+
+
+
+<!--AI-->
+
+<div class="page"
+
+id="ai">
+
+<h2>
+AI ASSISTANT
+</h2>
+
+
+<br>
+
+<input
+
+id="ask"
+
+placeholder="Say Hello">
+
+
+<button onclick="reply()">
+
+SEND
+
+</button>
+
+
+<h2 id="answer">
+
+WELCOME
+
+</h2>
+
+</div>
+
+
+
+
+<!--SETTING-->
+
+<div class="page"
+
+id="setting">
+
+<h2>
+SETTINGS
+</h2>
+
+<br>
+
+<button onclick="dark()">
+
+DARK MODE
+
+</button>
+
+<br>
+
+<button onclick="light()">
+
+LIGHT MODE
+
+</button>
+
+
+</div>
+
+
+
+
+<div class="nav">
+
+<div onclick="gohome()">
+🏠
+</div>
+
+<div>
+●
+</div>
+
+<div>
+◀
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+//PASSWORD
+
+function login(){
+
+let x=
+
+document.getElementById("pass")
+
+.value;
+
+
+if(x=="1212"){
+
+
+document.getElementById(
+
+"lockscreen"
+
+).style.display="none";
+
+
+document.getElementById(
+
+"home"
+
+).style.display="block";
+
+
+}
+
+else{
+
+alert("Wrong Password");
+
+}
+
+
+}
+
+
+
+//CLOCK
+
+function clock(){
+
+let t=new Date();
+
+let h=t.getHours();
+
+let m=t.getMinutes();
+
+
+if(m<10){
+
+m="0"+m;
+
+}
+
+
+document.getElementById(
+
+"time"
+
+).innerHTML=
+
+h+":"+m;
+
+
+}
+
+
+setInterval(clock,1000);
+
+
+
+//APPS
+
+function openapp(id){
+
+let p=
+
+document.getElementsByClassName(
+
+"page"
+
+);
+
+
+for(let i=0;i<p.length;i++){
+
+p[i].style.display="none";
+
+}
+
+
+document.getElementById(id)
+
+.style.display="block";
+
+
+}
+
+
+function gohome(){
+
+let p=
+
+document.getElementsByClassName(
+
+"page"
+
+);
+
+
+for(let i=0;i<p.length;i++){
+
+p[i].style.display="none";
+
+}
+
+
+}
+
+
+
+//CALCULATOR
+
+function sum(){
+
+let a=
+
++document.getElementById(
+
+"a"
+
+).value;
+
+
+let b=
+
++document.getElementById(
+
+"b"
+
+).value;
+
+
+document.getElementById(
+
+"result"
+
+).innerHTML=a+b;
+
+
+}
+
+
+
+//AI
+
+function reply(){
+
+let x=
+
+document.getElementById(
+
+"ask"
+
+).value.toLowerCase();
+
+
+if(x=="hello"){
+
+document.getElementById(
+
+"answer"
+
+).innerHTML=
+
+"Hello Boss";
+
+
+}
+
+else{
+
+
+document.getElementById(
+
+"answer"
+
+).innerHTML=
+
+"I AM YOUR AI ASSISTANT";
+
+
+}
+
+
+}
+
+
+
+//NOTES
+
+function save(){
+
+localStorage.setItem(
+
+"note",
+
+document.getElementById(
+
+"note"
+
+).value
+
+);
+
+
+alert("Saved");
+
+}
+
+
+
+//THEME
+
+function dark(){
+
+document.body.style.background=
+
+"black";
+
+}
+
+
+function light(){
+
+document.body.style.background=
+
+"white";
+
+
+document.body.style.color=
+
+"black";
+
+}
+
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Android 16 System</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+color:white;
+overflow:hidden;
+}
+
+#lockscreen{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(45deg,#000428,#004e92);
+
+}
+
+#time{
+
+font-size:70px;
+margin-bottom:20px;
+
+}
+
+input{
+
+padding:15px;
+width:300px;
+border:none;
+border-radius:30px;
+font-size:20px;
+
+}
+
+button{
+
+padding:15px;
+width:300px;
+margin-top:20px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:20px;
+
+}
+
+
+#home{
+
+display:none;
+height:100vh;
+overflow:auto;
+padding:20px;
+background:#111827;
+
+}
+
+
+.search{
+
+width:100%;
+padding:15px;
+border-radius:30px;
+
+}
+
+
+.apps{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:15px;
+
+margin-top:30px;
+
+}
+
+
+.app{
+
+height:80px;
+border-radius:25px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#222;
+
+cursor:pointer;
+
+}
+
+
+.page{
+
+display:none;
+margin-top:20px;
+padding:20px;
+background:#222;
+border-radius:25px;
+
+}
+
+
+.nav{
+
+position:fixed;
+
+bottom:10px;
+
+left:0;
+
+width:100%;
+
+display:flex;
+
+justify-content:space-around;
+
+font-size:35px;
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+
+<!--LOCK SCREEN-->
+
+
+<div id="lockscreen">
+
+<div id="time">
+00:00
+</div>
+
+
+<input type="password"
+
+placeholder="Password = 1212"
+
+id="pass">
+
+
+<button onclick="login()">
+
+UNLOCK
+
+</button>
+
+</div>
+
+
+
+<!--HOME SCREEN-->
+
+<div id="home">
+
+
+<h1>
+ANDROID 16
+</h1>
+
+
+<br>
+
+
+<input class="search"
+
+placeholder="Search Here">
+
+
+<div class="apps">
+
+
+<div class="app"
+onclick="openapp('calculator')">
+🧮
+</div>
+
+<div class="app"
+onclick="openapp('notes')">
+📝
+</div>
+
+<div class="app"
+onclick="openapp('ai')">
+🤖
+</div>
+
+<div class="app">
+📞
+</div>
+
+<div class="app">
+💬
+</div>
+
+<div class="app">
+🌐
+</div>
+
+<div class="app">
+📷
+</div>
+
+<div class="app">
+🖼
+</div>
+
+<div class="app">
+🎵
+</div>
+
+<div class="app">
+📁
+</div>
+
+<div class="app">
+📅
+</div>
+
+<div class="app">
+⏰
+</div>
+
+<div class="app">
+🎮
+</div>
+
+<div class="app">
+📶
+</div>
+
+<div class="app">
+🔵
+</div>
+
+<div class="app"
+onclick="openapp('setting')">
+⚙
+</div>
+
+
+</div>
+
+
+
+<!--Calculator-->
+
+<div class="page"
+
+id="calculator">
+
+<h2>
+Calculator
+</h2>
+
+<br>
+
+<input type="number"
+
+id="a"
+
+placeholder="Number">
+
+
+<br><br>
+
+
+<input type="number"
+
+id="b"
+
+placeholder="Number">
+
+
+<button onclick="sum()">
+
+ADD
+
+</button>
+
+
+<h2 id="result">
+
+0
+
+</h2>
+
+</div>
+
+
+
+<!--NOTES-->
+
+<div class="page"
+
+id="notes">
+
+
+<h2>
+Notes App
+</h2>
+
+<br>
+
+<textarea
+
+id="note"
+
+style="width:100%;
+height:150px">
+
+</textarea>
+
+
+<button onclick="save()">
+
+SAVE
+
+</button>
+
+</div>
+
+
+
+
+<!--AI-->
+
+<div class="page"
+
+id="ai">
+
+<h2>
+AI ASSISTANT
+</h2>
+
+
+<br>
+
+<input
+
+id="ask"
+
+placeholder="Say Hello">
+
+
+<button onclick="reply()">
+
+SEND
+
+</button>
+
+
+<h2 id="answer">
+
+WELCOME
+
+</h2>
+
+</div>
+
+
+
+
+<!--SETTING-->
+
+<div class="page"
+
+id="setting">
+
+<h2>
+SETTINGS
+</h2>
+
+<br>
+
+<button onclick="dark()">
+
+DARK MODE
+
+</button>
+
+<br>
+
+<button onclick="light()">
+
+LIGHT MODE
+
+</button>
+
+
+</div>
+
+
+
+
+<div class="nav">
+
+<div onclick="gohome()">
+🏠
+</div>
+
+<div>
+●
+</div>
+
+<div>
+◀
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+//PASSWORD
+
+function login(){
+
+let x=
+
+document.getElementById("pass")
+
+.value;
+
+
+if(x=="1212"){
+
+
+document.getElementById(
+
+"lockscreen"
+
+).style.display="none";
+
+
+document.getElementById(
+
+"home"
+
+).style.display="block";
+
+
+}
+
+else{
+
+alert("Wrong Password");
+
+}
+
+
+}
+
+
+
+//CLOCK
+
+function clock(){
+
+let t=new Date();
+
+let h=t.getHours();
+
+let m=t.getMinutes();
+
+
+if(m<10){
+
+m="0"+m;
+
+}
+
+
+document.getElementById(
+
+"time"
+
+).innerHTML=
+
+h+":"+m;
+
+
+}
+
+
+setInterval(clock,1000);
+
+
+
+//APPS
+
+function openapp(id){
+
+let p=
+
+document.getElementsByClassName(
+
+"page"
+
+);
+
+
+for(let i=0;i<p.length;i++){
+
+p[i].style.display="none";
+
+}
+
+
+document.getElementById(id)
+
+.style.display="block";
+
+
+}
+
+
+function gohome(){
+
+let p=
+
+document.getElementsByClassName(
+
+"page"
+
+);
+
+
+for(let i=0;i<p.length;i++){
+
+p[i].style.display="none";
+
+}
+
+
+}
+
+
+
+//CALCULATOR
+
+function sum(){
+
+let a=
+
++document.getElementById(
+
+"a"
+
+).value;
+
+
+let b=
+
++document.getElementById(
+
+"b"
+
+).value;
+
+
+document.getElementById(
+
+"result"
+
+).innerHTML=a+b;
+
+
+}
+
+
+
+//AI
+
+function reply(){
+
+let x=
+
+document.getElementById(
+
+"ask"
+
+).value.toLowerCase();
+
+
+if(x=="hello"){
+
+document.getElementById(
+
+"answer"
+
+).innerHTML=
+
+"Hello Boss";
+
+
+}
+
+else{
+
+
+document.getElementById(
+
+"answer"
+
+).innerHTML=
+
+"I AM YOUR AI ASSISTANT";
+
+
+}
+
+
+}
+
+
+
+//NOTES
+
+function save(){
+
+localStorage.setItem(
+
+"note",
+
+document.getElementById(
+
+"note"
+
+).value
+
+);
+
+
+alert("Saved");
+
+
+
+
+
+//THEME
+
+function dark(){
+
+document.body.style.background=
+
+"black";
+
+}
+
+
+function light(){
+
+document.body.style.background=
+
+"white";
+
+
+document.body.style.color=
+
+"black";
+
+}
+
+
+</script>
+
+</body>
+</html>
